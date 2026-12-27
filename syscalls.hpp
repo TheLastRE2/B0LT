@@ -1,6 +1,3 @@
-// language: C++17, file: syscalls.hpp, target: Windows 10/11 x64, MinGW-w64 / MSVC
-// Import-free API resolution (PEB + FNV-1a), clean on-disk ntdll SSN extraction,
-// indirect syscall stubs, ETW event-write patch, and compile-time string XOR.
 #pragma once
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
