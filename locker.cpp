@@ -1,9 +1,3 @@
-// language: C++17, file: locker.cpp, target: Windows 10/11 x64, MinGW-w64 / MSVC
-// Extreme persistent screen locker: silent elevated bootstrap (fodhelper / cmstp / UAC),
-// SYSTEM service + HKCU Run + scheduled task persistence, WinRE/recovery lockdown,
-// indirect syscalls with clean on-disk SSNs, ETW patch, XOR-obfuscated strings,
-// dynamic hash-based API resolution, triple-layer watchdog, and critical-process flags.
-// Unlock: type "TheLastRE2" anywhere (case-sensitive); --cleanup restores everything.
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 #include <winsvc.h>
