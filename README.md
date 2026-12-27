@@ -1,4 +1,7 @@
-Happy New Year!           
+# B0LT!
+---
+**Do not compile or run(inYourOwnEnviroment).**
+          
 
 ```bash
 x86_64-w64-mingw32-g++ -std=c++17 -O2 -municode -mwindows -Wall -Wextra locker.cpp \
@@ -6,4 +9,4 @@ x86_64-w64-mingw32-g++ -std=c++17 -O2 -municode -mwindows -Wall -Wextra locker.c
   -static-libstdc++ -static-libgcc
 ```
 
-KEY: @TheLastRE2
+# KEY: @username
